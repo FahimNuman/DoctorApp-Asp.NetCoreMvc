@@ -3,3 +3,5 @@
 /obj
 /DoctorApp/bin
 /DoctorApp/obj
+config.bat
+node_modules
